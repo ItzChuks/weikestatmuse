@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin · Weike Stat Muse</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="flex items-center justify-between gap-3 py-3 flex-wrap">
+        <a href="index.html" class="brand">
+          <svg class="ball" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fff" stroke="#1e293b" stroke-width="3"/><path d="M32 18l10 7-4 12H26l-4-12z" fill="#1e293b"/><path d="M32 18V5M42 25l12-5M38 37l8 11M26 37l-8 11M22 25l-12-5" stroke="#1e293b" stroke-width="3" fill="none"/></svg>
+          <span>Weike Stat Muse<small>Admin dashboard</small></span>
+        </a>
+        <div id="adminBar" class="flex items-center gap-2 flex-wrap" style="display:none">
+          <select id="tSelect" class="input" style="width:auto;max-width:220px" aria-label="Tournament"></select>
+          <button class="btn btn-sm btn-green" id="newT">+ New</button>
+          <button class="btn btn-sm btn-ghost" id="logout">Log out</button>
+        </div>
+      </div>
+      <nav class="nav" id="nav" style="display:none">
+        <a href="#/settings" data-r="settings">⚙️ Tournament</a>
+        <a href="#/teams" data-r="teams">👕 Teams</a>
+        <a href="#/draw" data-r="draw">🎲 Draw</a>
+        <a href="#/matches" data-r="matches">⚽ Matches &amp; goals</a>
+        <a href="#/knockout" data-r="knockout">🏆 Knockout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap py-6" id="app"><div class="loader"></div></main>
+
+  <script type="module" src="assets/js/admin.js"></script>
+</body>
+</html>
